@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "name": "All Skill Scaler Group Call Transcriptions (Take Nates Voice).pdf",
+      "path": "references/All Skill Scaler Group Call Transcriptions (Take Nates Voice).pdf"
+    },
+    {
+      "name": "How to Communicate With Clients, Hold Frame, and Create a Premium Experience.pdf",
+      "path": "references/How to Communicate With Clients, Hold Frame, and Create a Premium Experience.pdf"
+    },
+    {
+      "name": "Nate x Joost Sales Call Script - How To Run a Sales Call_ (2).pdf",
+      "path": "references/Nate x Joost Sales Call Script - How To Run a Sales Call_ (2).pdf"
+    },
+    {
+      "name": "New Skill Scaler Course Information Doc (UPDATED).pdf",
+      "path": "references/New Skill Scaler Course Information Doc (UPDATED).pdf"
+    },
+    {
+      "name": "Skill Scaler 1-1 Onboarding Call Transcripts To See How Nate Answers Questions And Details Strategy.pdf",
+      "path": "references/Skill Scaler 1-1 Onboarding Call Transcripts To See How Nate Answers Questions And Details Strategy.pdf"
+    },
+    {
+      "name": "ai sales bot insight.pdf",
+      "path": "references/ai sales bot insight.pdf"
+    },
+    {
+      "name": "dm scripts.pdf",
+      "path": "references/dm scripts.pdf"
+    },
+    {
+      "name": "document_pdf (1).pdf",
+      "path": "references/document_pdf (1).pdf"
+    },
+    {
+      "name": "final training of dm outreach.pdf",
+      "path": "references/final training of dm outreach.pdf"
+    },
+    {
+      "name": "fulfillment workflow.pdf",
+      "path": "references/fulfillment workflow.pdf"
+    },
+    {
+      "name": "how i speak to clients.pdf",
+      "path": "references/how i speak to clients.pdf"
+    },
+    {
+      "name": "how to push propaganda.pdf",
+      "path": "references/how to push propaganda.pdf"
+    },
+    {
+      "name": "how to send outbound dms twitter and IG.pdf",
+      "path": "references/how to send outbound dms twitter and IG.pdf"
+    },
+    {
+      "name": "how to send outreach.pdf",
+      "path": "references/how to send outreach.pdf"
+    },
+    {
+      "name": "pricing contractors & protecting margins.pdf",
+      "path": "references/pricing contractors & protecting margins.pdf"
+    },
+    {
+      "name": "pricing your offer and handling objections.pdf",
+      "path": "references/pricing your offer and handling objections.pdf"
+    },
+    {
+      "name": "selling in dms vs sales call.pdf",
+      "path": "references/selling in dms vs sales call.pdf"
+    },
+    {
+      "name": "the skill , offer , market connecton.pdf",
+      "path": "references/the skill , offer , market connecton.pdf"
+    },
+    {
+      "name": "the skill scaler outreach framework.pdf",
+      "path": "references/the skill scaler outreach framework.pdf"
+    },
+    {
+      "name": "think like agency owner not freelancer.pdf",
+      "path": "references/think like agency owner not freelancer.pdf"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}
